@@ -26,6 +26,6 @@
 ### Documentation links
 <!-- add link to document in the parenthesis -->
 <!-- - [Notion]() -->
-<!-- - [Jira]() -->
+<!-- - [FlowBoard]() -->
 <!-- - [Zeplin]() -->
 <!-- - [InvisionApp]() -->
